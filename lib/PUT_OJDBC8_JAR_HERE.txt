@@ -1,0 +1,2 @@
+Place your ojdbc8.jar file in this folder.
+Download from: https://www.oracle.com/database/technologies/appdev/jdbc-downloads.html
